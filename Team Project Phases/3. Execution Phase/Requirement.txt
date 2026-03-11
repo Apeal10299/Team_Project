@@ -1,0 +1,44 @@
+3) Planning Phase Folder
+  3.1 Entity Relationship Diagram (Sub Folder)
+    - EERD
+    - ERD
+    - Final Composite
+    - Logical Table
+
+  3.2 User Case Diagram (Sub Folder) 
+    - Overview
+    - Customer Overview
+    - Trader Overview
+    - Admin Overview
+
+  3.3 Requirement Catalogue (Sub Folder) ---- msw mean (most should could would or want)
+    - Functional requirement 
+    - Non-Functional requirement
+
+  3.4 Logo Design (Sub Folder)
+
+  3.5 Wireframe (Sub Folder)
+    - Front Interface  
+    - Register (Create an account || Trader and customer)
+    - Home Page
+    - Product Detail
+    - Category Page
+    - Cart Product Page
+    - Contact Us
+    - Invoice
+  • Customer Profile Page
+  • Login Page (Sign in)
+
+  • Trader Interface
+   - Profile Setting
+   - Add Product Page
+   - Product Detail Page
+
+  • Admin Interface
+   - Dashboard
+   - Add Traders
+   - Customer Page
+
+ 3.6 Product Development (SF)
+   - Frontend
+   - Backend
